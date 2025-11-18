@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FizzxDevv — Marketplace Jasa Editing & Web Development</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Poppins", sans-serif;
+      background: #0F0F0F;
+      color: #CFCFCF;
+    }
+
+    /* NAVBAR */
+    nav {
+      background: #0F0F0F;
+      padding: 18px 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid #1F1F1F;
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+
+    nav .logo {
+      font-size: 22px;
+      color: #00C853;
+      font-weight: 700;
+    }
+
+    nav ul {
+      display: flex;
+      gap: 25px;
+      list-style: none;
+    }
+
+    nav ul li a {
+      color: #CFCFCF;
+      text-decoration: none;
+      font-size: 15px;
+      transition: .3s;
+    }
+
+    nav ul li a:hover {
+      color: #00C853;
+    }
+
+    /* HERO */
+    .hero {
+      text-align: center;
+      padding: 80px 20px;
+    }
+
+    .hero h1 {
+      font-size: 40px;
+      font-weight: 700;
+      color: white;
+    }
+
+    .hero span {
+      color: #00C853;
+    }
+
+    .hero p {
+      margin-top: 10px;
+      color: #aaa;
+      font-size: 18px;
+    }
+
+    .search-box {
+      margin: 25px auto;
+      max-width: 450px;
+      display: flex;
+      background: #1A1A1A;
+      border: 1px solid #2A2A2A;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .search-box input {
+      flex: 1;
+      padding: 12px 15px;
+      background: none;
+      border: none;
+      color: #eee;
+      outline: none;
+    }
+
+    .search-box button {
+      background: #00C853;
+      border: none;
+      padding: 0 16px;
+      color: black;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    /* CATEGORY CHIPS */
+    .categories {
+      text-align: center;
+      margin-top: 25px;
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .chip {
+      padding: 8px 18px;
+      background: #1A1A1A;
+      border-radius: 50px;
+      border: 1px solid #2A2A2A;
+      color: #CFCFCF;
+      font-size: 14px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .chip:hover {
+      background: #00C853;
+      color: black;
+    }
+
+    /* SERVICES GRID */
+    .container {
+      max-width: 1100px;
+      margin: 50px auto;
+      padding: 20px;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 25px;
+      margin-top: 20px;
+    }
+
+    .card {
+      background: #1A1A1A;
+      padding: 22px;
+      border-radius: 16px;
+      border: 1px solid #2A2A2A;
+      transition: .3s ease;
+      cursor: pointer;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      border-color: #00C853;
+      box-shadow: 0 0 15px rgba(0,200,83,0.3);
+    }
+
+    .card h3 {
+      color: #A7FFEB;
+      margin-bottom: 10px;
+      font-size: 20px;
+      font-weight: 600;
+    }
+
+    .card p {
+      font-size: 14px;
+      line-height: 1.5;
+      color: #bbb;
+    }
+
+    .btn-order {
+      display: inline-block;
+      margin-top: 16px;
+      background: #00C853;
+      padding: 10px 16px;
+      border-radius: 8px;
+      color: black;
+      font-weight: bold;
+      text-decoration: none;
+      transition: .3s ease;
+    }
+
+    .btn-order:hover {
+      background: #02A96B;
+      transform: scale(1.05);
+    }
+
+    /* WHATSAPP FLOAT */
+    .wa-float {
+      position: fixed;
+      bottom: 25px;
+      right: 25px;
+      background: #00C853;
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 0 10px rgba(0,0,0,0.4);
+      cursor: pointer;
+      transition: .3s;
+    }
+
+    .wa-float:hover {
+      transform: scale(1.1);
+      background: #02A96B;
+    }
+
+    .wa-float img {
+      width: 32px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      margin-top: 60px;
+      color: #777;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <div class="logo">FizzxDevv</div>
+  <ul>
+    <li><a href="#">Beranda</a></li>
+    <li><a href="#">Layanan</a></li>
+    <li><a href="#">Tentang</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <h1>Marketplace Jasa <span>FizzxDevv</span></h1>
+  <p>Tempat terbaik untuk pesanan editing & development kamu.</p>
+
+  <div class="search-box">
+    <input type="text" placeholder="Cari layanan...">
+    <button>Cari</button>
+  </div>
+
+  <div class="categories">
+    <div class="chip">Editing</div>
+    <div class="chip">Web Dev</div>
+    <div class="chip">Desain</div>
+    <div class="chip">Branding</div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<div class="container">
+  <div class="services">
+
+    <div class="card">
+      <h3>Jasa Editing Foto</h3>
+      <p>Edit profesional untuk kebutuhan branding, produk, dan personal.</p>
+      <a href="#" class="btn-order" onclick="orderNow('Jasa Editing Foto')">Pesan Sekarang</a>
+    </div>
+
+    <div class="card">
+      <h3>Jasa Editing Video</h3>
+      <p>Editing cinematic, promosi, reels, dan konten bisnis lainnya.</p>
+      <a href="#" class="btn-order" onclick="orderNow('Jasa Editing Video')">Pesan Sekarang</a>
+    </div>
+
+    <div class="card">
+      <h3>Jasa Web Development</h3>
+      <p>Pembuatan website modern, cepat, dan responsif untuk bisnis kamu.</p>
+      <a href="#" class="btn-order" onclick="orderNow('Jasa Web Development')">Pesan Sekarang</a>
+    </div>
+
+    <div class="card">
+      <h3>Jasa UI/UX Design</h3>
+      <p>Desain interface premium, clean, dan profesional untuk aplikasi & web.</p>
+      <a href="#" class="btn-order" onclick="orderNow('Jasa UI/UX Design')">Pesan Sekarang</a>
+    </div>
+
+  </div>
+</div>
+
+<!-- WA FLOAT -->
+<a class="wa-float" onclick="orderNow('Halo, saya ingin bertanya tentang layanan.')">
+  <img src="https://cdn-icons-png.flaticon.com/512/124/124034.png">
+</a>
+
+<footer>
+  © 2025 FizzxDevv — All Rights Reserved
+</footer>
+
+<script>
+  function orderNow(serviceName) {
+    const waNumber = "6288991114939"; 
+    const msg = `halo kak, saya ingin konfirmasi pesanan saya (${serviceName})`;
+    const url = `https://wa.me/${waNumber}?text=${encodeURIComponent(msg)}`;
+
+    window.open(url, "_blank");
+  }
+</script>
+
+</body>
+</html>
